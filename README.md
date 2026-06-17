@@ -13,5 +13,10 @@ T-shirt: https://geedup.co.nz/t-shirt/
 Tracksuit: https://geedup.co.nz/tracksuit/
 # Content Platform
 Medium: https://medium.com/@kiranaslam634
+Blogger: https://geedupclothing78.blogspot.com/2026/05/geedup-clothing-symbol-of-authentic.html
 # Latest Article
-https://medium.com/@kiranaslam634/geedup-hoodie-modern-streetwear-fashion-trends-3c234fd50c21
+https://medium.com/@kiranaslam634/how-geedup-is-defining-streetwear-style-this-year-eaaf7c367c9d
+
+# Cloud Property
+Notion: https://app.notion.com/p/Geedup-Hoodie-The-Ultimate-Streetwear-Essential-3696e6af184880dc8a99e26fcdd6860c
+
