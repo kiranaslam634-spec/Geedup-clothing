@@ -17,9 +17,13 @@ Medium: https://medium.com/@kiranaslam634
 Blogger: https://geedupclothing78.blogspot.com/2026/05/geedup-clothing-symbol-of-authentic.html
 
 # Brand Profiles
+
 Pinterest : https://www.pinterest.com/kiranaslam634/
+
 About me: https://about.me/geedu
+
 Card: https://geedup.carrd.co/
+
 Gravatar : https://gravatar.com/kiranaslam634
 
 # Latest Article
