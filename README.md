@@ -32,3 +32,13 @@ https://medium.com/@kiranaslam634/how-geedup-is-defining-streetwear-style-this-y
 # Cloud Property
 Notion: https://app.notion.com/p/Geedup-Hoodie-The-Ultimate-Streetwear-Essential-3696e6af184880dc8a99e26fcdd6860c
 
+# Google brand hub
+
+Sites Google
+
+https://sites.google.com/view/geedupclothing34/home
+
+Google slides
+
+https://docs.google.com/presentation/d/1PyhWYPBOQVHq_tTV2dkXuMDWdAeyhy1klvrzlw8P8Q0/edit?usp=sharing
+
